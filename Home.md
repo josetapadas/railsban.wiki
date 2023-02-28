@@ -8,4 +8,4 @@ Welcome to the railsban wiki, supporting the "From 0 to Live in 1h with RoR" pre
 - [Installing Ruby and Rails on Windows](https://github.com/josetapadas/railsban/wiki/Installing-Ruby-and-Rails-on-Windows)
 
 ### 2. Creating our Rails application
-[Creating our Rails app and a Home controller](https://github.com/josetapadas/railsban/wiki/Creating-our-Rails-app-and-a-simple-controller)
+- [Creating our Rails app and a Home controller](https://github.com/josetapadas/railsban/wiki/Creating-our-Rails-app-and-a-simple-controller)

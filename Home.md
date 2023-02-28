@@ -1,1 +1,8 @@
 Welcome to the railsban wiki, supporting the "From 0 to Live in 1h with RoR" presentation for SINFO'30.
+
+## Table of Contents
+
+### 1. Installing the required tools
+- [Installing Ruby and Rails on (Debian) Linux](https://github.com/josetapadas/railsban/wiki/Installing-Ruby-and-Rails-on-(Debian)-Linux)
+- [Installing Ruby and Rails on macOS](https://github.com/josetapadas/railsban/wiki/Installing-Ruby-and-Rails-on-macOS)
+- [Installing Ruby and Rails on Windows](https://github.com/josetapadas/railsban/wiki/Installing-Ruby-and-Rails-on-Windows)

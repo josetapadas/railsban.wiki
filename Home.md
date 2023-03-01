@@ -10,6 +10,7 @@ Welcome to the railsban wiki, supporting the "From 0 to Live in 1h with RoR" pre
 ### 2. Creating our Rails application
 - [Creating our Rails app and a Home controller](https://github.com/josetapadas/railsban/wiki/Creating-our-Rails-app-and-a-simple-controller)
 - [Creating our Card and Status models](https://github.com/josetapadas/railsban/wiki/Creating-our-Card-and-Status-models)
+- [Styling then Kanban board](https://github.com/josetapadas/railsban/wiki/Styling-then-Kanban-board)
 
 --- 
 

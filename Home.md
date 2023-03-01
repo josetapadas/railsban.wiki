@@ -12,6 +12,9 @@ Welcome to the railsban wiki, supporting the "From 0 to Live in 1h with RoR" pre
 - [Creating our Card and Status models](https://github.com/josetapadas/railsban/wiki/Creating-our-Card-and-Status-models)
 - [Styling then Kanban board](https://github.com/josetapadas/railsban/wiki/Styling-then-Kanban-board)
 
+
+### 3. Deploying the application
+
 --- 
 
 ![image](https://user-images.githubusercontent.com/2318265/222013169-1ee967b6-eb88-4c2b-96cd-03686c139cbf.png)

@@ -9,3 +9,7 @@ Welcome to the railsban wiki, supporting the "From 0 to Live in 1h with RoR" pre
 
 ### 2. Creating our Rails application
 - [Creating our Rails app and a Home controller](https://github.com/josetapadas/railsban/wiki/Creating-our-Rails-app-and-a-simple-controller)
+
+--- 
+
+![image](https://user-images.githubusercontent.com/2318265/222013169-1ee967b6-eb88-4c2b-96cd-03686c139cbf.png)

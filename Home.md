@@ -14,6 +14,7 @@ Welcome to the railsban wiki, supporting the "From 0 to Live in 1h with RoR" pre
 
 
 ### 3. Deploying the application
+- [Installing the Heroku cli](https://github.com/josetapadas/railsban/wiki/Installing-the-Heroku-cli)
 
 --- 
 

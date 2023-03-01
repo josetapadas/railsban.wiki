@@ -41,3 +41,37 @@ By accessing that endpoint we'll see our application:
 
 
 ## 2) Creating our first controller
+
+We can now generate our main controller for the home page by running the following command: 
+
+```
+rails generate controller Home
+```
+
+This will generate a ruby class in _app/controllers/home_controller.rb_ that will represent our controller. Let us then define a new action called `index`: 
+
+```
+class HomeController < ApplicationController
+    def index
+    end
+end
+```
+
+The convention on this flow is to then have a corresponding view for the action matching the same name on the `views` folder, meaning we can then add a view at _app/views/home/index.html.erb_:
+
+```
+<h1>Railsban</h1>
+<p>Welcome to our Kanban board on Rails!</p>
+```
+
+Now we must inform the application that our root route, meaning the map that will inform the rails app to match request endpoints to a certain controller and action, by modifying at _config/routes.rb_:
+
+```
+Rails.application.routes.draw do
+  root "home#index"
+end
+```
+
+When we start our app, accessing the `root` we can then see:
+
+<img width="1624" alt="image" src="https://user-images.githubusercontent.com/2318265/222012813-5d459406-add4-4d80-88a0-5370dedce5ff.png">
